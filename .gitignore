@@ -1,6 +1,10 @@
-.venv/
-__pycache__/
-*.pyc
-.env
-.ipynb_checkpoints/
-.python-version
+# Python-generated files
+_pycache_/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
